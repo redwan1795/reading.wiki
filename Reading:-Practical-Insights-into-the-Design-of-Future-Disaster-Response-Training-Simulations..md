@@ -13,6 +13,10 @@
 
 6.1. Distributed Dynamic Decisionmaking simulation solves problems in ambiguous situations by collaboratively managing resources and helps to build decision making and collaborative skills.
 6.2. LeveePatroller a single-player training game focuses on sense-making skills.
-6.3.  Smith and Ericson(2009)developedaVRtrainingsimulationtoteachﬁre-safety skills to children.
- 
+6.3. Smith and Ericson(2009)developed a VR training simulation to teachﬁre-safety skills to children that can enhance the enthusiasm of children to learn even when topics are tedious where the immersive nature of VR can introduce diﬀerent challenges.
+7. High Fidelity vs. Low Fidelity simulation scope is discussed. 
+8. Design and evaluation of Coordination Game, Ice House wearable augmented reality interface and Team Coordination and Planning game is discussed.  
+9. Mixed Reality approach is discussed which requires no high fidelity simulation and unlike VR, it combines virtual information with a physical reality experience which can take place physical spaces i.e. open field, abandoned construction or training field. Explicit or implicit interaction scope with the environment is provided.
+10. It says that gains from moving towards low-ﬁdelity and mixed reality simulations can be signiﬁcant: the invention of new methods of combining wearable computers with mixed reality gameplay, ensuring replayable and long-term experiences, and advance training measurement instruments are all possible.
+
 
