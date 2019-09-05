@@ -20,8 +20,13 @@ a. Don't critically discuss the impact of technologies on the children.
 b. Explore who defines the nature of the interaction between children and technology.
 
 4. The review focuses on
+
 a. purposes technology
+
 b. power dynamics
+
 c. how they relate to the agency of autistic children
+
 d. how technological research for autistic children conceptualizes various involved stakeholders(e.g., parents, teachers, peers, and therapists)
+
 e. inherent effects the technologies have on these stakeholders especially autistic children and advocates for a change in perspective when it comes to designing and creating technologies for autistic children.
