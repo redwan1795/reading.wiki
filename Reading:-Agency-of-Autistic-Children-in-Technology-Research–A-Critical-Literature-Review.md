@@ -21,7 +21,7 @@ b. Explore who defines the nature of the interaction between children and techno
 
 4. The review focuses on
 
-a. purposes technology
+a. purposes of technology
 
 b. power dynamics
 
