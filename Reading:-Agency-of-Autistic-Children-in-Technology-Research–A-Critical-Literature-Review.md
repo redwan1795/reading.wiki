@@ -9,10 +9,14 @@ KattaSpiel,ChristopherFrauenberger,OsKeyes,andGeraldineFitzpatrick.2019.Agencyof
 3. [Further Reading] Previous reviews provided useful overviews of 
 a. [Technologies for Autism](https://www.morganclaypool.com/doi/abs/10.2200/S00533ED1V01Y201309ARH004). 
 b. investigated a specific context of use such as serious games [[Link](https://link.springer.com/chapter/10.1007%2F978-3-319-11623-5_9)]. 
+
 c. interventions for reading comprehension [[link](https://www.sciencedirect.com/science/article/pii/S1750946713001116?via%3Dihub)],
 d. speech generation [[Link](https://link.springer.com/article/10.1007%2Fs10803-014-2314-4)]
 e. social robotics [[Link](https://onlinelibrary.wiley.com/doi/abs/10.1002/aur.1527)]
 
+But what is missing from previous reviews are as followed claimed by the authors of this paper.
+a. Don't critically discuss the impact of technologies on the children.
+b. Explore who defines the nature of the interaction between children and technology.
 
 
 
