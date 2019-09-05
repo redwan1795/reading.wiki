@@ -3,7 +3,16 @@ KattaSpiel,ChristopherFrauenberger,OsKeyes,andGeraldineFitzpatrick.2019.Agencyof
 
 ## Summary
 1. The paper establishes seven categories through analysis i.e. behavior analysis, assistive technologies, education, social skills, therapy, and well-being and to show the technologies embody normative expectations of a [Neurotypical](https://en.wikipedia.org/wiki/Neurotypical) society which predominantly views autism as a medical deficit in need of ‘correction‘.
+
 2. Authors identify lack of design for technologies that are geared towards the interests, needs, and desires of autistic children. Authors also provide guidance on how to consider agency in use. 
+
+3. [Further Reading] Previous reviews provided useful overviews of 
+a. [Technologies for Autism](https://www.morganclaypool.com/doi/abs/10.2200/S00533ED1V01Y201309ARH004). 
+b. investigated a specific context of use such as serious games [[Link](https://link.springer.com/chapter/10.1007%2F978-3-319-11623-5_9)]. 
+c. interventions for reading comprehension [[link](https://www.sciencedirect.com/science/article/pii/S1750946713001116?via%3Dihub)],
+d. speech generation [[Link](https://link.springer.com/article/10.1007%2Fs10803-014-2314-4)]
+e. social robotics [[Link](https://onlinelibrary.wiley.com/doi/abs/10.1002/aur.1527)]
+
 
 
 
