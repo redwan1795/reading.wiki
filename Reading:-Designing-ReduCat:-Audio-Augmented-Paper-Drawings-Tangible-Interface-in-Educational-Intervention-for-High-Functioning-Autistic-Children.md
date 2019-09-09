@@ -20,3 +20,6 @@
 
 ## Summary
 
+1. Paper discusses ReduCat, audio augmented paper drawing a tangible user interface system. The system records audio snippets on standard paper drawings using a tangible user interface that can be shared between the therapist and the child.
+2.  The paper highlights the qualities and benefits of using tangible audio augmented artifacts in educational intervention for children with ASD. 
+
