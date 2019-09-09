@@ -63,3 +63,5 @@ Design objective 1: augment standard paper drawings with the possibility of reco
 Design objective 2: embed computation capabilities into tangible artefacts, making the “computer” disappear from the child experience. This would maintain the natural interaction between child and therapist, thus reducing child distraction.
 
 Design objective 3: ensure ease of use. The therapist should be able to easily use and configure the system.
+
+7. The child and the therapist collaborate to draw with standard pens on a standard blank sheet of paper. When the system is placed over a sheet of paper drawing, it captures and understands the sheet’s content drawn under it. The child starts recording the story with their own voice. The system couples the drawn captured section with the child’s own voice. The therapist moves and records their voice on another area of the drawing. The child listens to their own voice by replacing the system where they recorded their voice and activating the playback of the audio. 
