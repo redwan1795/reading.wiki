@@ -65,3 +65,15 @@ Design objective 2: embed computation capabilities into tangible artefacts, maki
 Design objective 3: ensure ease of use. The therapist should be able to easily use and configure the system.
 
 7. The child and the therapist collaborate to draw with standard pens on a standard blank sheet of paper. When the system is placed over a sheet of paper drawing, it captures and understands the sheet’s content drawn under it. The child starts recording the story with their own voice. The system couples the drawn captured section with the child’s own voice. The therapist moves and records their voice on another area of the drawing. The child listens to their own voice by replacing the system where they recorded their voice and activating the playback of the audio. 
+
+8. proof-of-concept used a few sensors, several electronic components, and a sheet of paper with a social story printed on it. The sensors were used to recognize the drawing on the sheet of paper.  model of interaction enhanced the imaginative expression of the paper medium, and could better support the collaborative interaction between the therapist and the child. 
+9. The new prototype was based on redesigned miniaturized electronics embedded on an engineered 3D printed “cat head” shape.
+10. The software’s system, running on the embedded tiny microcontroller, detects and captures drawing scenes 
+Figure 1 First Prototype (Left – circuit board; Right – interactive mock-up) and generates events in their presence. This functionality was implemented by using vision sensors. The software running the system reduced the incidence of missed detection, increasing the stability of the drawing-detecting process. The Arduino Integrated Development Environment (IDE) was used for combining components with specific functionalities, such as audio, tracking and user interface
+11. Several challenges become apparent i.e.
+a. reducing volume in order to aid graspability was still a concern. 
+b.  concerns over the prototype’s power system, in which different electronics components required their own separate batteries. 
+c. poor space management, and increased its weight. It was therefore decided that all the electronics and consequently the power system had to be refined
+d. the definition of the ratio between audio quality and recording time had to be settled. It was decided, through several iterations, to settle upon 8 kHz and 1 minute respectively, privileging audio quality over recording time.
+e.  user safety issues were considered in light of the prototype’s components being prone to overheating.
+f. prototype was subject to a heuristic evaluation by experts on autism from different backgrounds, consisting of psychology, engineering, design, and computer science. 
