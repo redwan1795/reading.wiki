@@ -45,4 +45,21 @@
 5. Such studies should be considered in light of Prieto et al. [28] review of augmented paper systems in educational settings, where their ability to accommodate a variety of classroom settings and activities were noted. 
 For a review of prototyping interactions practices and challenges in designing tangible user interfaces, refer to [1,2]. 
 
+## Design Process
 
+1. Authors observed that often either the child or the therapist wrote down on the sheet of paper or on the child’s notebook a description of the contents of the social story cards. These descriptions were intended to act as a memory aid for the continuation of the activity at a later time, or for parents to become aware of their child’s educational rehabilitation activities. 
+
+2. field research study conducted via participant observation at three centres across Scotland and Italy.  Observation participants were children (714) ranging from mid to high functioning, and therapists ranging from new (less than two years) to expert (more than five years). 
+
+3. the project stakeholders appreciated the use of the paper component because of its simplicity and ease of use, for its expressive potential, and for its ability to be shared. 
+
+4. The research team (composed of an interaction designer, a senior human-computer interaction researcher, a cognitive science researcher, and a product designer).
+
+5. According to the project stakeholders, handling physical-digital artefacts rather than digital computer representations offers several benefits for children with autism and their therapist.
+
+6. 
+Design objective 1: augment standard paper drawings with the possibility of recording audio from the child and therapist’s oral narration. Therapists could then create educational activities involving the child’s voice presenting the stories on paper without the need to write on the paper (although writing may still be a possibility if needed). 
+
+Design objective 2: embed computation capabilities into tangible artefacts, making the “computer” disappear from the child experience. This would maintain the natural interaction between child and therapist, thus reducing child distraction.
+
+Design objective 3: ensure ease of use. The therapist should be able to easily use and configure the system.
