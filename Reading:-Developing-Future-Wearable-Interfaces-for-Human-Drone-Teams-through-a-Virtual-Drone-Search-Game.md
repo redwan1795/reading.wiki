@@ -47,5 +47,10 @@ d. Twiddler, a handheld mouse, and keyboard. The player can use it to set waypoi
 
 e. Tap: The player uses Tap to select the drones and to provide different instructions to them such as to change the altitude, search, and send to a specific point on the map. To increase Tap accuracy, we customize Tap to recognize only ten inputs from the user.
 
-f. Handheld Mouse: To provide player input to the system,  the player can use it to set waypoints for the drone, select a drone, and to provide different instruction to the drones(e.g., change drone altitude, send drone).
+f. Handheld Mouse: To provide player input to the system,  the player can use it to set waypoints for the drone, select a drone, and provide different instruction to the drones(e.g., change drone altitude, send drone).
+
+14. Statistical measures were used to analyze the game performance.
+
+15. In this study, participants controlled multiple drones using Gesture and Tap input modalities. The study found increased performance and decreased workload for the Gesture condition compared to the Tap condition. 
+The study recommends that future studies continue using Tap condition and test this with a more real-world simulation. 
 
